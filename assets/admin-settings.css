@@ -28,7 +28,7 @@
     color: black;
 }
 
-.plugin-heading-wrap p {
+.plugin-heading-wrap > p {
     font-weight: 400;
     font-size: 0.875rem;
     line-height: 1.25rem;
@@ -216,36 +216,41 @@
     cursor: not-allowed;
 }
 
-/* Notices override */
-.bl-typography-admin-wrap .notice {
+/* Typography form notices */
+.bl-typography-admin-wrap .bl-typography-notice {
     position: relative;
-    background-color: #f0fdf4;
-    border: 1px solid #bbf7d0;
-    border-left: 0.25rem solid #22c55e;
+    border-style: solid;
+    border-width: 1px 1px 1px 0.25rem;
     padding: 0.75rem 2.5rem 0.75rem 1rem;
     border-radius: 0.375rem;
-    color: #14532d;
     box-shadow: none;
     margin: 0.5rem 0 1rem 0;
 }
 
-.bl-typography-admin-wrap .notice p {
+.bl-typography-admin-wrap .bl-typography-notice > p {
     margin: 0;
     font-size: 0.875rem;
     font-weight: 500;
     color: inherit;
 }
 
-.bl-typography-admin-wrap .notice.notice-error {
+.bl-typography-admin-wrap .bl-typography-notice.notice-success {
+    background-color: #f0fdf4;
+    border-color: #bbf7d0;
+    border-left-color: #22c55e;
+    color: #14532d;
+}
+
+.bl-typography-admin-wrap .bl-typography-notice.notice-error {
     background-color: #fef2f2;
     border-color: #fecaca;
     border-left-color: #ef4444;
     color: #7f1d1d;
 }
 
-.bl-typography-admin-wrap .notice .notice-dismiss {
+.bl-typography-admin-wrap .bl-typography-notice .notice-dismiss {
     text-decoration: none;
 }
-.bl-typography-admin-wrap .notice .notice-dismiss:before {
+.bl-typography-admin-wrap .bl-typography-notice .notice-dismiss:before {
     color: currentColor;
 }

@@ -4,7 +4,7 @@
         <h1>Bold Label Core Typography</h1>
         
         <?php if (!empty($upload_message)): ?>
-            <div class="notice notice-<?php echo esc_attr($upload_status); ?> is-dismissible">
+            <div class="notice notice-<?php echo esc_attr($upload_status); ?> bl-typography-notice is-dismissible">
                 <p><?php echo esc_html($upload_message); ?></p>
             </div>
         <?php endif; ?>

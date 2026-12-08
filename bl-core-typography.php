@@ -2,7 +2,7 @@
 /**
  * Plugin Name: BL Core Typography
  * Description: Loads Bold Label core typography tokens globally.
- * Version: 1.3.0
+ * Version: 1.3.1
  * Update URI: https://github.com/hteinLinn210/bl-core-typography-plugin
  */
 
@@ -383,7 +383,7 @@ function bl_core_typography_settings_page() {
         $heading = sanitize_text_field(wp_unslash($_POST['heading_font_family']));
         bl_set_typography_tokens($heading, $body);
         $upload_message = 'Typography assignments saved successfully!';
-        $upload_status = 'updated';
+        $upload_status = 'success';
     }
 
     // Handle Delete
@@ -403,7 +403,7 @@ function bl_core_typography_settings_page() {
                     $fonts = array_values($fonts);
                     
                     $upload_message = 'Font deleted securely and removed from CSS.';
-                    $upload_status = 'updated';
+                    $upload_status = 'success';
                 } else {
                     $upload_message = 'Failed to delete font (permissions issue).';
                     $upload_status = 'error';
@@ -447,7 +447,7 @@ function bl_core_typography_settings_page() {
                         bl_sync_fonts_from_directory(); // Rebuild CSS
                         
                         $upload_message = 'Font uploaded and added to CSS successfully!';
-                        $upload_status = 'updated';
+                        $upload_status = 'success';
                     } else {
                         $upload_message = 'Error moving the uploaded file. Check folder permissions.';
                         $upload_status = 'error';
