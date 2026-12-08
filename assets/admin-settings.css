@@ -1,0 +1,251 @@
+.bl-typography-admin-wrap *,
+.bl-typography-admin-wrap *::before,
+.bl-typography-admin-wrap *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.bl-typography-admin-wrap {
+    margin-top: 2rem;
+    font-family: inter, sans-serif;
+    color: #111827;
+}
+
+.bl-typography-admin-wrap .plugin-heading-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    font-family: inter, sans-serif;
+    margin-bottom: 3rem;
+}
+
+.plugin-heading-wrap h1 {
+    font-weight: 500;
+    font-size: 2.25rem;
+    line-height: 2.75rem;
+    letter-spacing: -0.045rem;
+    color: black;
+}
+
+.plugin-heading-wrap p {
+    font-weight: 400;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    letter-spacing: 0%;
+    color: #414651;
+}
+
+/* Override default WP table styles */
+.bl-typography-admin-wrap table.form-table {
+    margin-top: 0;
+    width: 100%;
+}
+
+/* Outer Table (Sections) */
+.bl-typography-admin-wrap > .form-table > tbody > tr > th {
+    width: 15.625rem;
+    padding: 2.375rem 0;
+    font-size: 1rem;
+    font-weight: 600;
+    color: #374151;
+    vertical-align: top;
+}
+
+.bl-typography-admin-wrap > .form-table > tbody > tr > td {
+    padding: 1.5rem 0;
+    vertical-align: top;
+}
+
+/* Inner Table (Fields) */
+.bl-typography-admin-wrap .form-table .form-table {
+    margin-bottom: 1rem;
+}
+.bl-typography-admin-wrap .form-table .form-table th {
+    width: 15.625rem;
+    padding: 1rem 0;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #111827;
+    vertical-align: middle;
+}
+.bl-typography-admin-wrap .form-table .form-table td {
+    padding: 1rem 0;
+    vertical-align: middle;
+}
+.bl-typography-admin-wrap .form-table .form-table tr:first-child th,
+.bl-typography-admin-wrap .form-table .form-table tr:first-child td {
+    padding-top: 0;
+}
+
+/* Inputs & Selects */
+.bl-typography-admin-wrap input[type="text"],
+.bl-typography-admin-wrap select {
+    width: 100%;
+    max-width: 28.125rem;
+    height: 2.5rem;
+    padding: 0 0.75rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+    color: #9ca3af;
+    background-color: #ffffff;
+    box-shadow: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%239ca3af'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M19 9l-7 7-7-7'%3E%3C/path%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 1rem;
+}
+
+.bl-typography-admin-wrap input[type="text"] {
+    background-image: none;
+    color: #6b7280;
+}
+
+.bl-typography-admin-wrap input[type="text"]:focus,
+.bl-typography-admin-wrap select:focus {
+    border-color: #d1d5db;
+    outline: none;
+    box-shadow: 0 0 0 1px #d1d5db;
+}
+
+/* File Input Styling */
+.bl-typography-admin-wrap input[type="file"] {
+    font-size: 0.875rem;
+    color: #9ca3af;
+}
+.bl-typography-admin-wrap input[type="file"]::file-selector-button {
+    height: 2.25rem;
+    padding: 0 1rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.375rem;
+    background-color: #ffffff;
+    color: #6b7280;
+    font-size: 0.8125rem;
+    cursor: pointer;
+    margin-right: 0.75rem;
+}
+
+/* Buttons */
+.bl-typography-admin-wrap .button-primary {
+    background-color: #4b5563 !important;
+    border: none !important;
+    color: #ffffff !important;
+    padding: 0 1.25rem !important;
+    height: 2.25rem !important;
+    line-height: 2.25rem !important;
+    font-size: 0.875rem !important;
+    font-weight: 500 !important;
+    border-radius: 0.375rem !important;
+    cursor: pointer !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+}
+.bl-typography-admin-wrap .button-primary:hover {
+    background-color: #374151 !important;
+}
+
+/* Description Text */
+.bl-typography-admin-wrap p.description {
+    font-size: 0.8125rem;
+    color: #6b7280;
+    margin-top: 2rem;
+}
+
+/* Uploaded Fonts Table */
+.bl-typography-admin-wrap .wp-list-table {
+    border: 1px solid #e5e7eb;
+    border-radius: 0.25rem;
+    box-shadow: none;
+    width: 100%;
+    max-width: 43.75rem;
+    border-collapse: collapse;
+}
+
+.bl-typography-admin-wrap .wp-list-table thead th {
+    background-color: #ffffff;
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #111827;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+}
+
+.bl-typography-admin-wrap .wp-list-table tbody td {
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+    color: #6b7280;
+    border-bottom: 1px solid #e5e7eb;
+    vertical-align: middle;
+    background-color: #ffffff;
+}
+
+.bl-typography-admin-wrap .wp-list-table tbody td:first-child {
+    font-weight: 400;
+}
+
+.bl-typography-admin-wrap .wp-list-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.bl-typography-admin-wrap .button-link-delete {
+    background: transparent !important;
+    border: none !important;
+    padding: 0.25rem !important;
+    cursor: pointer !important;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.bl-typography-admin-wrap .button-link-delete svg {
+    stroke: #ef4444;
+    transition: stroke 0.2s;
+}
+
+.bl-typography-admin-wrap .button-link-delete:hover svg {
+    stroke: #b91c1c;
+}
+
+.bl-typography-admin-wrap .button-link-delete[disabled] svg {
+    stroke: #fca5a5;
+    cursor: not-allowed;
+}
+
+/* Notices override */
+.bl-typography-admin-wrap .notice {
+    position: relative;
+    background-color: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    border-left: 0.25rem solid #22c55e;
+    padding: 0.75rem 2.5rem 0.75rem 1rem;
+    border-radius: 0.375rem;
+    color: #14532d;
+    box-shadow: none;
+    margin: 0.5rem 0 1rem 0;
+}
+
+.bl-typography-admin-wrap .notice p {
+    margin: 0;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: inherit;
+}
+
+.bl-typography-admin-wrap .notice.notice-error {
+    background-color: #fef2f2;
+    border-color: #fecaca;
+    border-left-color: #ef4444;
+    color: #7f1d1d;
+}
+
+.bl-typography-admin-wrap .notice .notice-dismiss {
+    text-decoration: none;
+}
+.bl-typography-admin-wrap .notice .notice-dismiss:before {
+    color: currentColor;
+}

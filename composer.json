@@ -1,0 +1,13 @@
+{
+    "name": "hteinlinn210/bl-core-typography-plugin",
+    "description": "Manage sitewide typography tokens and custom fonts in WordPress, with Gutenberg and Elementor support.",
+    "type": "wordpress-plugin",
+    "require": {
+        "yahnis-elsts/plugin-update-checker": "6.0"
+    },
+    "config": {
+        "platform": {
+            "php": "7.4.0"
+        }
+    }
+}
